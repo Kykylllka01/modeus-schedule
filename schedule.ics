@@ -4,9 +4,9 @@ PRODID:-//Custis/Modeus//Schedule Calendar App//RU
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:0e3f8b2a-995d-4a21-af42-18cd067c7636
-SEQUENCE:0
+SEQUENCE:1
 ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
-DTSTAMP;TZID=Asia/Yekaterinburg:20261215T125025
+DTSTAMP;TZID=Asia/Yekaterinburg:20261216T103420
 DTSTART;TZID=Asia/Yekaterinburg:20261215T155500
 DTEND;TZID=Asia/Yekaterinburg:20261215T191000
 SUMMARY:Методы искусственного интеллекта. Модуль 2 / Интеллектуальные системы\, основанные на знаниях / МИИ Л-02
@@ -19,7 +19,7 @@ BEGIN:VEVENT
 UID:60778a93-be3c-4382-b9c5-403593249b99
 SEQUENCE:0
 ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
-DTSTAMP;TZID=Asia/Yekaterinburg:20261215T125025
+DTSTAMP;TZID=Asia/Yekaterinburg:20261216T103420
 DTSTART;TZID=Asia/Yekaterinburg:20261218T083000
 DTEND;TZID=Asia/Yekaterinburg:20261218T114500
 SUMMARY:Проектно-технологический практикум / Проектирование взаимодействия между программными объектами / ПТП П-03
@@ -32,7 +32,7 @@ BEGIN:VEVENT
 UID:6e2ec63e-88d9-4daf-8cfa-ce5423af7973
 SEQUENCE:1
 ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
-DTSTAMP;TZID=Asia/Yekaterinburg:20261215T125025
+DTSTAMP;TZID=Asia/Yekaterinburg:20261216T103420
 DTSTART;TZID=Asia/Yekaterinburg:20261214T083000
 DTEND;TZID=Asia/Yekaterinburg:20261214T114500
 SUMMARY:Проектно-технологический практикум / Проектирование взаимодействия между программными объектами / ПТП П-03
@@ -45,7 +45,7 @@ BEGIN:VEVENT
 UID:7efbd10d-1f87-4f4c-8b1f-0cb52b5fe33e
 SEQUENCE:0
 ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
-DTSTAMP;TZID=Asia/Yekaterinburg:20261215T125025
+DTSTAMP;TZID=Asia/Yekaterinburg:20261216T103420
 DTSTART;TZID=Asia/Yekaterinburg:20261217T174000
 DTEND;TZID=Asia/Yekaterinburg:20261217T205000
 SUMMARY:Создание и сопровождение информационных ресурсов (Модуль 1) / Инструментальные системы моделирования требований к информационным ресурсам / СиС ИР 1 П-04
@@ -58,7 +58,7 @@ BEGIN:VEVENT
 UID:14a52e2f-2a89-4de0-a8ce-1b0880a553b3
 SEQUENCE:0
 ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
-DTSTAMP;TZID=Asia/Yekaterinburg:20261215T125031
+DTSTAMP;TZID=Asia/Yekaterinburg:20261216T103431
 DTSTART;TZID=Asia/Yekaterinburg:20261225T083000
 DTEND;TZID=Asia/Yekaterinburg:20261225T114500
 SUMMARY:Методы искусственного интеллекта. Модуль 2 / Отчет по выполненной работе и обсуждение результатов / МИИ П-06
@@ -71,7 +71,7 @@ BEGIN:VEVENT
 UID:6785ad87-a3c6-48d8-af60-3f620b0cb139
 SEQUENCE:0
 ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
-DTSTAMP;TZID=Asia/Yekaterinburg:20261215T125031
+DTSTAMP;TZID=Asia/Yekaterinburg:20261216T103431
 DTSTART;TZID=Asia/Yekaterinburg:20261221T083000
 DTEND;TZID=Asia/Yekaterinburg:20261221T114500
 SUMMARY:Проектно-технологический практикум / Заключение / ПТП П-03
@@ -84,7 +84,7 @@ BEGIN:VEVENT
 UID:67bb0abb-31b9-46eb-bf54-4ae28c1a15b2
 SEQUENCE:0
 ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
-DTSTAMP;TZID=Asia/Yekaterinburg:20261215T125031
+DTSTAMP;TZID=Asia/Yekaterinburg:20261216T103431
 DTSTART;TZID=Asia/Yekaterinburg:20261223T083000
 DTEND;TZID=Asia/Yekaterinburg:20261223T114500
 SUMMARY:Проектно-технологический практикум / Заключение / ПТП П-03
@@ -97,7 +97,7 @@ BEGIN:VEVENT
 UID:8bb38e53-d926-4833-98a3-10e46401498e
 SEQUENCE:1
 ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
-DTSTAMP;TZID=Asia/Yekaterinburg:20261215T125031
+DTSTAMP;TZID=Asia/Yekaterinburg:20261216T103431
 DTSTART;TZID=Asia/Yekaterinburg:20261224T083000
 DTEND;TZID=Asia/Yekaterinburg:20261224T114500
 SUMMARY:Создание и сопровождение информационных ресурсов (Модуль 1) / Инструментальные системы моделирования требований к информационным ресурсам / СиС ИР 1 П-04
@@ -110,7 +110,7 @@ BEGIN:VEVENT
 UID:9be45aa3-82e5-45f8-b135-5fb2e0df998f
 SEQUENCE:0
 ORGANIZER;CN=Modeus:MAILTO:noreply@modeus.org
-DTSTAMP;TZID=Asia/Yekaterinburg:20261215T125031
+DTSTAMP;TZID=Asia/Yekaterinburg:20261216T103431
 DTSTART;TZID=Asia/Yekaterinburg:20261226T120500
 DTEND;TZID=Asia/Yekaterinburg:20261226T153500
 SUMMARY:Мобильная разработка (Модуль 2) / SimpleAdapter / МобР-2 П-06
